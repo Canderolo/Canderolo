@@ -1,3 +1,4 @@
+<div align="center">
 [![Hits](https://hits.sh/github.com/Canderolo.svg?label=socious&color=acff6b&labelColor=fdff4f&logo=base64)](https://hits.sh/github.com/Canderolo/)
 
 
