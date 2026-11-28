@@ -1,4 +1,3 @@
 <div align="center"> guys lemme lock in
 
-<div align="center"> [ata](https://detakampung.atabook.org/)
-
+<div align="center"> belajar
