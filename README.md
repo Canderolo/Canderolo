@@ -1,14 +1,14 @@
 
 <div align="center"> 
-guys lemme lock in
+         uh
 </div>
 
 
 <div align="left">
-      [ata](https://detakampung.atabook.org/) 
+           lemme
 </div>
 
 
 <div align="right">
-           [![Hits](https://hits.sh/github.com/Canderolo.svg?label=socious&color=acff6b&labelColor=fdff4f&logo=base64)](https://hits.sh/github.com/Canderolo/)
+           lock in
 </div>
