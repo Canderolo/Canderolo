@@ -1,14 +1,1 @@
-
-<div align="center"> 
-         uh
-</div>
-
-
-<div align="left">
-           lemme
-</div>
-
-
-<div align="right">
-           lock in
-</div>
+![aura](https://files.catbox.moe/2d4fg6.jpg)
