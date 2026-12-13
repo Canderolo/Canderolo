@@ -8,6 +8,5 @@
     i think is sick
 </div>
 
-<div align="center">
-    [O⁠_⁠o](https://detakampung.atabook.org)
+<div align="center">[ata](https://detakampung.atabook.org)
 </div>
