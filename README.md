@@ -8,11 +8,15 @@
 ![aura](https://files.catbox.moe/2d4fg6.jpg)
 
 <div align="left">
-    i am
+    yep,i think 
+</div>
+
+<div align="center">
+    i'm pretty strong
 </div>
 
 <div align="right">
-    sick
+    after all
 </div>
 
 <div align="center">
