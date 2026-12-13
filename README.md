@@ -8,11 +8,11 @@
 ![aura](https://files.catbox.moe/2d4fg6.jpg)
 
 <div align="left">
-    the whole i things 
+    i am
 </div>
 
 <div align="right">
-    i think is sick
+    sick
 </div>
 
 <div align="center">
