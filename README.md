@@ -7,3 +7,7 @@
 <div align="right">
     i think is sick
 </div>
+
+<div align="center">
+    [O⁠_⁠o](detakampung.atabook.org)
+</div>
