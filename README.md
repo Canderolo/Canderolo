@@ -10,6 +10,6 @@
 
 <div align="center">
 
-[ata](https://detakampung.atabook.org)
+[O⁠_⁠o](https://detakampung.atabook.org)
 
 </div>
