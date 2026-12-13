@@ -9,5 +9,5 @@
 </div>
 
 <div align="center">
-    [O⁠_⁠o](detakampung.atabook.org)
+    [ata](detakampung.atabook.org)
 </div>
