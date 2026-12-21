@@ -5,18 +5,10 @@
 </div>
 
 
-![aura](https://files.catbox.moe/2d4fg6.jpg)
-
-<div align="left">
-    yep,i think 
-</div>
+![aura](https://https://files.catbox.moe/1fi4r3.gif)
 
 <div align="center">
-    i'm pretty strong
-</div>
-
-<div align="right">
-    after all
+    😭😭😭
 </div>
 
 <div align="center">
