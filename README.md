@@ -5,7 +5,7 @@
 </div>
 
 
-![aura](https://https://files.catbox.moe/1fi4r3.gif)
+![hackmon](https://https://files.catbox.moe/1fi4r3.gif)
 
 <div align="center">
     😭😭😭
@@ -13,6 +13,6 @@
 
 <div align="center">
 
-[O⁠_⁠o](https://detakampung.atabook.org)
+[ata](https://detakampung.atabook.org)
 
 </div>
