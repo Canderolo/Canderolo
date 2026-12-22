@@ -4,8 +4,11 @@
 
 </div>
 
-
+<div align="center">
+    
 ![Animation](https://files.catbox.moe/1fi4r3.gif)
+
+</div>
 
 <div align="center">
     😭😭😭
